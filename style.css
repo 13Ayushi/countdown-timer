@@ -1,0 +1,108 @@
+/* Reset basic styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 550px;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+}
+
+/* Title */
+.container h1 {
+    font-size: 2.5rem;
+    background: linear-gradient(to right, #419aff, #2be3ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+}
+
+/* Input section */
+.input-section {
+    margin-bottom: 25px;
+}
+
+.input-section label {
+    font-weight: bold;
+    color: #444;
+}
+
+.input-section input {
+    margin: 5px;
+    padding: 12px 14px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: border 0.3s ease;
+}
+
+.input-section input:focus {
+    border-color: #ff416c;
+}
+
+/* Start button */
+#startBtn {
+    padding: 12px 25px;
+    margin-top: 10px;
+    font-size: 16px;
+    background: linear-gradient(to right, #00b4db, #0083b0);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#startBtn:hover {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    transform: scale(1.05);
+}
+
+/* Countdown display */
+.countdown {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+.countdown div {
+    background: linear-gradient(to right, #00f2fe, #4facfe);
+    color: #fff;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 15px;
+    min-width: 100px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.countdown div:hover {
+    transform: scale(1.1);
+}
+
+/* Time numbers */
+.countdown span {
+    display: block;
+    font-size: 30px;
+    font-weight: bold;
